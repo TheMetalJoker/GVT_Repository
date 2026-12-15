@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f1eb">
+  <title>ESA — Licht in Bewegung</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <header class="masthead">
+      <p class="kicker">Graphical Visualisation Technologies</p>
+      <h1>Meine EA 8 - Lichter auf einer Kreisbahn mit Toon Shading</h1>
+    </header>
+
+    <section class="stage" aria-label="Interaktive WebGL-Szene">
+      <canvas id="glCanvas" aria-label="WebGL-Szene mit rotem Torus, grüner und blauer Kugel sowie grauer Ebene"></canvas>
+      <div class="stage-caption"><span id="modeLabel" aria-live="polite">Modus: Phong</span></div>
+      <p id="status" class="status" role="status" aria-live="polite"></p>
+    </section>
+
+    <section class="content-grid" aria-label="Bedienung und Implementierung">
+      <div class="panel controls-panel">
+        <p class="section-index">01 / INTERAKTION</p>
+        <dl class="controls">
+          <div><dt><kbd>l</kbd></dt><dd>Beide Punktlichter gemeinsam um 15° auf ihrer Kreisbahn weiterdrehen.</dd></div>
+          <div><dt><kbd>t</kbd></dt><dd>Phong- und Toon-Shading wechseln.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <footer class="notes">
+      <div class="sources">
+        <p class="section-index">QUELLEn</p>
+        <p>GVT — <cite>Graphical Visualisation Technologies</cite>, Kapitel 14 „BEL – Beleuchtung“: Abschn. 14.9, Aufg. BEL-02</p>
+        <p>https://webglsamples.org/toon-shading/toon-shading.html</p>
+        <p>https://de.wikipedia.org/wiki/Cel_Shading</p>
+        <p>https://en.wikipedia.org/wiki/Cel_shading</p>
+        <p>https://en.wikibooks.org/wiki/GLSL_Programming/Unity/Toon_Shading</p>
+      </div>
+    </footer>
+  </main>
+<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"8607d2a720d14b038279025b2b5a82e5","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
